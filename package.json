@@ -1,0 +1,15 @@
+{
+  "name": "ai-governance-qe-roadmap",
+  "private": true,
+  "scripts": {
+    "test": "./run_all.sh",
+    "test:day1": "PYTHONPATH=. python3 -m unittest discover -s day-1-statistical-thresholds",
+    "test:day2": "PYTHONPATH=. python3 -m unittest discover -s day-2-fairness-bias",
+    "test:day3": "PYTHONPATH=. python3 -m unittest discover -s day-3-consumer-outcomes",
+    "test:day4": "PYTHONPATH=. python3 -m unittest discover -s day-4-explainability-uncertainty",
+    "test:day5": "PYTHONPATH=. python3 -m unittest discover -s day-5-auditable-hitl",
+    "test:day6": "PYTHONPATH=. python3 -m unittest discover -s day-6-model-risk-drift",
+    "test:day7": "PYTHONPATH=. python3 -m unittest discover -s day-7-governance-ci-gate && python3 day-7-governance-ci-gate/gate.py",
+    "gate": "python3 day-7-governance-ci-gate/gate.py"
+  }
+}

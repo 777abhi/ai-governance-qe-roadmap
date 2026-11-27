@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+evidence-pack.json
+evidence-pack.md
+gate-report.json
